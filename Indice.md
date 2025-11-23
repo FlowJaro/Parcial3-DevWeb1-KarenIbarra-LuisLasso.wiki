@@ -1,4 +1,4 @@
-* [D](url)
+* [Descripción General](https://github.com/FlowJaro/Parcial3-DevWeb1-KarenIbarra-LuisLasso/wiki/Descripci%C3%B3n-General)
 * [Objetivos del proyecto](url)
 * [Funcionalidades principales](url)
 * [Tecnologías Utilizar](url)
