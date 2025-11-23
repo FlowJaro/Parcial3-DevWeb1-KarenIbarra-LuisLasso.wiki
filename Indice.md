@@ -4,5 +4,5 @@
 * [Tecnologías Utilizar](https://github.com/FlowJaro/Parcial3-DevWeb1-KarenIbarra-LuisLasso/wiki/Tecnologías-a-utilizar)
 * [Alcance del MVP](https://github.com/FlowJaro/Parcial3-DevWeb1-KarenIbarra-LuisLasso/wiki/Alcance-del-MVP)
 * [Entidades Principales](https://github.com/FlowJaro/Parcial3-DevWeb1-KarenIbarra-LuisLasso/wiki/Entidades-Principales)
-* [Endpoints Implementados](https://github.com/FlowJaro/Parcial3-DevWeb1-KarenIbarra-LuisLasso/wiki/Endpionts-Implementados)
+* [Endpoints Implementados](https://github.com/FlowJaro/Parcial3-DevWeb1-KarenIbarra-LuisLasso/wiki/Endpoints-Implementados)
 * [Conclusión](https://github.com/FlowJaro/Parcial3-DevWeb1-KarenIbarra-LuisLasso/wiki/Conclusión)
