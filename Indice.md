@@ -1,4 +1,4 @@
-* [Descripción General](url)
+* [D](url)
 * [Objetivos del proyecto](url)
 * [Funcionalidades principales](url)
 * [Tecnologías Utilizar](url)
