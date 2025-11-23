@@ -9,7 +9,7 @@
 *	ORM: Sequelize o TypeORM
 *	Swagger UI Express
 
-# Frontend
+## Frontend
 *	Vue 3 (Script Setup)
 *	Vite
 *	Vue Router
