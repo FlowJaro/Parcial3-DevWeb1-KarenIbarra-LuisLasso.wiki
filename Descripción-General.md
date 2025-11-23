@@ -1,4 +1,4 @@
-* [Indice](url) 
+* [Indice](https://github.com/FlowJaro/Parcial3-DevWeb1-KarenIbarra-LuisLasso/wiki/Indice) 
 
 
 Cocina Fácil es una aplicación web full-stack diseñada para gestionar y consultar recetas de cocina caseras.
