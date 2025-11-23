@@ -9,7 +9,7 @@ Además, incluye un módulo de ingredientes que facilita su administración y pe
 
 El proyecto se desarrolla utilizando TypeScript + Express para el backend, Vue 3 (Script Setup) para el frontend y Swagger para la documentación de la API.
 
-<img width="150" height="150" alt="Gemini_Generated_Image_9q02wr9q02wr9q02" src="https://github.com/user-attachments/assets/a395d3ea-8def-4ad7-aee2-b47cfa1c2e8e" />
+<img width="250" height="250" alt="Gemini_Generated_Image_9q02wr9q02wr9q02" src="https://github.com/user-attachments/assets/a395d3ea-8def-4ad7-aee2-b47cfa1c2e8e" />
 
 
 
