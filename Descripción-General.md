@@ -8,3 +8,7 @@ Además, incluye un módulo de ingredientes que facilita su administración y pe
 
 
 El proyecto se desarrolla utilizando TypeScript + Express para el backend, Vue 3 (Script Setup) para el frontend y Swagger para la documentación de la API.
+
+
+ http://googleusercontent.com/image_generation_content/1
+
