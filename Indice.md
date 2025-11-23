@@ -1,5 +1,5 @@
 * [Descripción General](https://github.com/FlowJaro/Parcial3-DevWeb1-KarenIbarra-LuisLasso/wiki/Descripci%C3%B3n-General)
-* [Objetivos del proyecto](url)
+* [Objetivos del proyecto](https://github.com/FlowJaro/Parcial3-DevWeb1-KarenIbarra-LuisLasso/wiki/Objetivos-del-proyecto)
 * [Funcionalidades principales](url)
 * [Tecnologías Utilizar](url)
 * [Alcance del MVP](url)
